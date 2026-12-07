@@ -8,6 +8,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 const NAV_LINKS = [
   { href: "/work", label: "Work" },
+  { href: "/services", label: "Services" },
   { href: "/capabilities", label: "Capabilities" },
   { href: "/studio", label: "Studio" },
 ];
@@ -16,10 +17,6 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
   const shouldReduceMotion = useReducedMotion();
-
-  useEffect(() => {
-    setMobileOpen(false);
-  }, [pathname]);
 
   useEffect(() => {
     if (mobileOpen) {
@@ -94,6 +91,7 @@ export default function Navbar() {
             <div className="flex flex-col space-y-6 text-lg font-serif uppercase tracking-widest">
               <Link
                 href="/"
+                onClick={() => setMobileOpen(false)}
                 className={`py-2 border-b hairline-border ${
                   pathname === "/" ? "italic font-bold text-accent" : "text-foreground"
                 }`}
@@ -104,6 +102,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  onClick={() => setMobileOpen(false)}
                   className={`py-2 border-b hairline-border ${
                     pathname === link.href ? "italic font-bold text-accent" : "text-foreground"
                   }`}
@@ -115,6 +114,7 @@ export default function Navbar() {
             <div className="pt-4">
               <Link
                 href="/contact"
+                onClick={() => setMobileOpen(false)}
                 className="block w-full text-center px-6 py-4 bg-accent text-white text-xs uppercase tracking-[0.3em] font-bold rounded-sm"
               >
                 Start a Project

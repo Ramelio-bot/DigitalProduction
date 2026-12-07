@@ -2,41 +2,10 @@
 
 import Hero from "@/components/Hero";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import portfolioData from "@/data/portfolio.json";
-
-const CORE_PILLARS = [
-  {
-    id: "01",
-    title: "Video Production",
-    summary: "Commercial reels, documentaries, and brand narratives built with cinema-grade pacing.",
-  },
-  {
-    id: "02",
-    title: "Photography",
-    summary: "Editorial, architectural, and commercial product photography tailored for luxury positioning.",
-  },
-  {
-    id: "03",
-    title: "App Development",
-    summary: "Scalable cross-platform SaaS and internal web applications engineered for reliability.",
-  },
-  {
-    id: "04",
-    title: "Web Solutions",
-    summary: "Next.js web architectures with 90+ PageSpeed scores, SEO optimization, and clean UX.",
-  },
-  {
-    id: "05",
-    title: "AI Specialist",
-    summary: "Custom LLM integrations, RAG pipelines, and domain-tuned AI agents without key exposure.",
-  },
-  {
-    id: "06",
-    title: "AI Automation",
-    summary: "End-to-end automated workflows connecting content pipelines, APIs, and scheduled delivery.",
-  },
-];
+import { FEATURED_SERVICES } from "@/data/services";
 
 const FEATURED_IDS = ["01", "02", "11", "07"];
 
@@ -47,47 +16,47 @@ export default function HomeClient() {
     <div className="flex flex-col">
       <Hero />
 
-      {/* Capabilities Snapshot */}
+      {/* Featured Services Snapshot (Max 6) */}
       <section className="py-24 md:py-36 bg-background px-6 border-b hairline-border">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 md:mb-20">
             <div className="max-w-2xl space-y-4">
               <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-muted block">
-                Integrated Capabilities
+                OUR SERVICES
               </span>
               <h2 className="text-4xl md:text-6xl font-serif leading-tight">
-                Six Disciplines Under <span className="italic">One Roof.</span>
+                Creative Solutions. <span className="italic">Digital Possibilities.</span>
               </h2>
             </div>
             <Link
-              href="/capabilities"
+              href="/services"
               className="inline-flex items-center gap-3 text-xs uppercase tracking-[0.25em] font-bold text-accent hover:text-muted transition-colors group"
             >
-              <span>Explore All Capabilities</span>
+              <span>Explore All Services</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" />
             </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border hairline-border">
-            {CORE_PILLARS.map((pillar) => (
+            {FEATURED_SERVICES.map((service) => (
               <Link
-                key={pillar.id}
-                href={`/contact?service=${encodeURIComponent(pillar.title)}`}
+                key={service.id}
+                href={`/services#${service.anchorId}`}
                 className="bg-white p-10 md:p-12 hover:bg-[#F9F9F9] transition-colors flex flex-col justify-between group"
               >
                 <div>
                   <span className="text-[10px] font-bold tracking-widest text-muted block mb-6">
-                    {pillar.id}
+                    {service.id}
                   </span>
                   <h3 className="text-2xl md:text-3xl font-serif mb-4 group-hover:italic transition-all">
-                    {pillar.title}
+                    {service.title}
                   </h3>
-                  <p className="text-sm text-muted leading-relaxed">
-                    {pillar.summary}
+                  <p className="text-sm text-muted leading-relaxed line-clamp-2">
+                    {service.description}
                   </p>
                 </div>
                 <div className="pt-8 mt-8 border-t hairline-border flex items-center justify-between text-[10px] uppercase tracking-widest font-bold text-accent">
-                  <span>Inquire Service</span>
+                  <span>View Details</span>
                   <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </div>
               </Link>
@@ -125,11 +94,12 @@ export default function HomeClient() {
                 className="group block space-y-6"
               >
                 <div className="relative aspect-[16/10] bg-[#F3F3F3] hairline-border overflow-hidden">
-                  <img
+                  <Image
                     src={project.thumbnail}
                     alt={project.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute top-4 left-4 px-3 py-1 bg-white/90 backdrop-blur-md text-[10px] uppercase tracking-widest font-bold hairline-border">
                     {project.category}

@@ -2,6 +2,18 @@
 
 All notable changes to the Digipro Web project will be documented in this file.
 
+## [Unreleased] - 2026-12-07
+### Added
+- **Comprehensive `/services` Page & Service Architecture**:
+  - Created `src/data/services.ts` containing 6 Featured Services (`01–06`), 4 full Service Categories with 24 structured services (`#1–#24`), 3 `Products & Solutions in Development`, 5-stage `From Idea to Execution` workflow, and 4 `Why DigiPro` pillars using existing design tokens and Indonesian copy.
+  - Built `src/app/services/page.tsx` (with SEO metadata/OG/Twitter tags) and `src/app/services/ServicesClient.tsx` featuring asymmetric Hero, 6 Featured Services grid with anchor jumps, interactive category filters (`All Services`, `Creative Production`, `Web & Digital`, `Branding & Strategy`, `Education & Specialized`), Development Roadmap section, Process Timeline, Why DigiPro section, and CTA block using existing contact routes.
+  - Integrated `/services` into `src/components/Navbar.tsx`, Footer Navigation in `src/app/layout.tsx`, and `src/app/sitemap.ts`.
+  - Updated `src/app/HomeClient.tsx` Featured Services grid to pull the 6 Featured Services from `src/data/services.ts` with `"Explore All Services"` link to `/services`.
+
+## [Unreleased] - 2026-11-26
+### Scheduled
+- **Batch 1 Completion (`post-8.jpg` & `post-9.jpg`) + Pause Directive**: Scheduled final 2 posts of the 3x3 Instagram Grid to Digipro (`6af1ee41fc43f81b786e0de7` / `@digipro.salatiga`) starting at `19:00 WIB` (`12:00 UTC`): Post #8 (`2026-11-26`, ID `6b08095ed64830538969116c`) and Post #9 (`2026-11-27`, ID `6b08095f57d63b59ae32294d`). Auto-scheduling paused after Post #9 per user directive.
+
 ## [Unreleased] - 2026-11-25
 ### Added
 - **Full Website UX, Content & Conversion Upgrade**:

@@ -103,6 +103,7 @@ export default function RootLayout({
                 <h2 className="text-[10px] uppercase tracking-widest font-bold">Navigation</h2>
                 <ul className="space-y-4 text-[10px] font-bold uppercase tracking-widest">
                   <li><Link href="/work" className="hover:text-muted transition-colors">Work</Link></li>
+                  <li><Link href="/services" className="hover:text-muted transition-colors">Services</Link></li>
                   <li><Link href="/capabilities" className="hover:text-muted transition-colors">Capabilities</Link></li>
                   <li><Link href="/studio" className="hover:text-muted transition-colors">Studio</Link></li>
                   <li><Link href="/contact" className="hover:text-muted transition-colors">Contact</Link></li>
