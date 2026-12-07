@@ -5,8 +5,8 @@ All notable changes to the Digipro Web project will be documented in this file.
 ## [Unreleased] - 2026-12-07
 ### Added
 - **Comprehensive `/services` Page & Service Architecture**:
-  - Created `src/data/services.ts` containing 6 Featured Services (`01–06`), 4 full Service Categories with 24 structured services (`#1–#24`), 3 `Products & Solutions in Development`, 5-stage `From Idea to Execution` workflow, and 4 `Why DigiPro` pillars using existing design tokens and Indonesian copy.
-  - Built `src/app/services/page.tsx` (with SEO metadata/OG/Twitter tags) and `src/app/services/ServicesClient.tsx` featuring asymmetric Hero, 6 Featured Services grid with anchor jumps, interactive category filters (`All Services`, `Creative Production`, `Web & Digital`, `Branding & Strategy`, `Education & Specialized`), Development Roadmap section, Process Timeline, Why DigiPro section, and CTA block using existing contact routes.
+  - Created `src/data/services.ts` containing 6 Featured Services (`01–06`), 4 full Service Categories with **27 structured services (`01–27`)** merging all existing Digipro capabilities (including *UI/UX & Design-to-Web Conversion*, *Website Maintenance & Performance*, *AI Specialist & Custom Integration*, and *AI Workflow & Content Automation*), 3 `Products & Solutions in Development`, 5-stage `From Idea to Execution` timeline, and 4 `Why DigiPro` pillars.
+  - Built `src/app/services/page.tsx` and refined `src/app/services/ServicesClient.tsx` with a minimalist editorial grid (hairline dividers, generous whitespace, uniform 3x2 Featured Services, underline category filters, zero heavy boxes).
   - Integrated `/services` into `src/components/Navbar.tsx`, Footer Navigation in `src/app/layout.tsx`, and `src/app/sitemap.ts`.
   - Updated `src/app/HomeClient.tsx` Featured Services grid to pull the 6 Featured Services from `src/data/services.ts` with `"Explore All Services"` link to `/services`.
 

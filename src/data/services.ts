@@ -10,8 +10,6 @@ export interface FeaturedServiceItem {
   description: string;
   categoryKey: ServiceCategoryKey;
   anchorId: string;
-  image?: string;
-  imageAlt?: string;
 }
 
 export interface ServiceDetailItem {
@@ -64,8 +62,6 @@ export const FEATURED_SERVICES: FeaturedServiceItem[] = [
       "Produksi video promosi, company profile, dokumentasi, dan storytelling yang dikemas secara profesional.",
     categoryKey: "Creative Production",
     anchorId: "category-creative-production",
-    image: "/studio/studio-gear.jpg",
-    imageAlt: "Perangkat lensa dan kamera produksi video",
   },
   {
     id: "02",
@@ -74,8 +70,6 @@ export const FEATURED_SERVICES: FeaturedServiceItem[] = [
       "Pengembangan website, aplikasi, dan sistem digital yang dirancang sesuai kebutuhan operasional bisnis.",
     categoryKey: "Web & Digital",
     anchorId: "category-web-digital",
-    image: "/portfolio/ai-agent.jpg",
-    imageAlt: "Lingkungan pengembangan sistem dan aplikasi web",
   },
   {
     id: "03",
@@ -89,7 +83,7 @@ export const FEATURED_SERVICES: FeaturedServiceItem[] = [
     id: "04",
     title: "AI Creative Studio",
     description:
-      "Produksi konten visual berbantuan AI, termasuk cinematic storytelling, video edukasi, dan visual kreatif.",
+      "Produksi konten visual berbantuan AI, integrasi sistem cerdas, hingga otomasi alur kerja kreatif.",
     categoryKey: "Education & Specialized",
     anchorId: "category-education-specialized",
   },
@@ -117,7 +111,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
     key: "Creative Production",
     heading: "CREATIVE & VISUAL PRODUCTION",
     subtitle:
-      "Layanan produksi audio-visual dan fotografi komersial dengan eksekusi oleh tim inti dan jaringan spesialis produksi.",
+      "Produksi audio-visual dan fotografi komersial oleh tim inti bersama jaringan spesialis produksi.",
     items: [
       {
         number: 1,
@@ -198,7 +192,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
     key: "Web & Digital",
     heading: "WEB & DIGITAL SOLUTIONS",
     subtitle:
-      "Perancangan website, aplikasi kustom, dan sistem operasional bisnis dengan arsitektur modern yang terukur.",
+      "Pengembangan website, sistem bisnis, konversi antarmuka UI/UX, dan optimasi performa teknis.",
     items: [
       {
         number: 10,
@@ -218,14 +212,22 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
       },
       {
         number: 12,
-        id: "service-custom-web-application",
-        title: "Custom Web Application",
+        id: "service-figma-to-nextjs",
+        title: "UI/UX & Design-to-Web Conversion",
         description:
-          "Pengembangan aplikasi berbasis web sesuai kebutuhan operasional organisasi.",
+          "Implementasi desain Figma maupun prototipe UI/UX menjadi kode Next.js dan React yang rapi, responsif, dan presisi.",
         categoryKey: "Web & Digital",
       },
       {
         number: 13,
+        id: "service-custom-web-application",
+        title: "Custom Web Application",
+        description:
+          "Pengembangan aplikasi berbasis web dan platform SaaS sesuai kebutuhan operasional organisasi.",
+        categoryKey: "Web & Digital",
+      },
+      {
+        number: 14,
         id: "service-mobile-application-development",
         title: "Mobile Application Development",
         description:
@@ -233,7 +235,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Web & Digital",
       },
       {
-        number: 14,
+        number: 15,
         id: "service-business-management-systems",
         title: "Business Management Systems",
         description:
@@ -241,15 +243,15 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Web & Digital",
       },
       {
-        number: 15,
-        id: "service-website-application-maintenance",
-        title: "Website & Application Maintenance",
+        number: 16,
+        id: "service-performance-maintenance",
+        title: "Website Maintenance & Performance",
         description:
-          "Layanan pemeliharaan, pembaruan, optimasi teknis, bug fixing, dan dukungan sistem sesuai kontrak.",
+          "Pemeliharaan berkala, optimasi kecepatan muat dan Core Web Vitals, perbaikan bug SSR, serta dukungan teknis sesuai kontrak.",
         categoryKey: "Web & Digital",
       },
       {
-        number: 16,
+        number: 17,
         id: "service-system-integration",
         title: "System Integration",
         description:
@@ -266,7 +268,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
       "Penguatan identitas merek, posisi komunikasi, dan konsultasi arah kreatif untuk organisasi dan pimpinan usaha.",
     items: [
       {
-        number: 17,
+        number: 18,
         id: "service-brand-identity-graphic-design",
         title: "Brand Identity & Graphic Design",
         description:
@@ -274,7 +276,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Branding & Strategy",
       },
       {
-        number: 18,
+        number: 19,
         id: "service-digital-advertising-campaign",
         title: "Digital Advertising & Campaign",
         description:
@@ -282,7 +284,7 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Branding & Strategy",
       },
       {
-        number: 19,
+        number: 20,
         id: "service-executive-personal-branding",
         title: "Executive Personal Branding",
         description:
@@ -290,16 +292,16 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Branding & Strategy",
       },
       {
-        number: 20,
+        number: 21,
         id: "service-social-media-management",
         title: "Social Media Management",
         description:
           "Pengelolaan media sosial secara selektif untuk perusahaan besar dan instansi dengan kebutuhan komunikasi yang terstruktur.",
         categoryKey: "Branding & Strategy",
-        note: "Tersedia secara selektif untuk kebutuhan komunikasi korporasi & instansi terstruktur.",
+        note: "Tersedia secara selektif untuk perusahaan besar dan instansi terstruktur.",
       },
       {
-        number: 21,
+        number: 22,
         id: "service-creative-consulting",
         title: "Creative Consulting",
         description:
@@ -313,18 +315,26 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
     key: "Education & Specialized",
     heading: "EDUCATION & SPECIALIZED SERVICES",
     subtitle:
-      "Program edukasi teknologi kreatif, produksi konten AI terkurasi, dan materi pembelajaran visual digital.",
+      "Pengembangan AI spesialis, otomasi alur kerja, produksi AI terkurasi, serta pelatihan keterampilan digital.",
     items: [
       {
-        number: 22,
-        id: "service-creative-education-workshops",
-        title: "Creative Education & Workshops",
+        number: 23,
+        id: "service-ai-specialist-integration",
+        title: "AI Specialist & Custom Integration",
         description:
-          "Pelatihan dan workshop mengenai teknologi kreatif, produksi konten, editing, AI, dan keterampilan digital sesuai kompetensi tim.",
+          "Perancangan asisten AI, integrasi model bahasa (LLM) dan basis pengetahuan bisnis dengan arsitektur keamanan sisi server.",
         categoryKey: "Education & Specialized",
       },
       {
-        number: 23,
+        number: 24,
+        id: "service-ai-workflow-automation",
+        title: "AI Workflow & Content Automation",
+        description:
+          "Otomasi alur kerja berulang, orkestrasi API, hingga sistem penjadwalan dan distribusi konten multi-platform.",
+        categoryKey: "Education & Specialized",
+      },
+      {
+        number: 25,
         id: "service-ai-studio-production",
         title: "AI Studio Production",
         description:
@@ -332,7 +342,15 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
         categoryKey: "Education & Specialized",
       },
       {
-        number: 24,
+        number: 26,
+        id: "service-creative-education-workshops",
+        title: "Creative Education & Workshops",
+        description:
+          "Pelatihan dan workshop mengenai teknologi kreatif, produksi konten, editing, AI, dan keterampilan digital sesuai kompetensi tim.",
+        categoryKey: "Education & Specialized",
+      },
+      {
+        number: 27,
         id: "service-digital-learning-content",
         title: "Digital Learning Content",
         description:
@@ -396,21 +414,21 @@ export const WHY_DIGIPRO_POINTS: WhyDigiproItem[] = [
   {
     title: "Integrated Creative & Digital Solutions",
     description:
-      "Satu mitra strategis untuk menyelaraskan kebutuhan produksi visual, branding, hingga pengembangan sistem digital agar konsisten dari konsep hingga rilis.",
+      "Satu mitra untuk menyelaraskan kebutuhan produksi visual, branding, hingga sistem digital agar konsisten dari konsep hingga rilis.",
   },
   {
     title: "Experienced Specialist Network",
     description:
-      "Dikerjakan oleh tim inti bersama jaringan spesialis terkurasi di bidang sinematografi, desain, rekayasa web, dan AI sesuai kebutuhan proyek.",
+      "Dikerjakan oleh tim inti bersama jaringan spesialis di bidang sinematografi, desain, rekayasa web, dan AI sesuai kebutuhan proyek.",
   },
   {
     title: "Clear Scope & Professional Workflow",
     description:
-      "Setiap proyek diawali kesepakatan ruang lingkup, jadwal pengerjaan, dan tahapan revisi yang transparan tanpa asumsi sepihak.",
+      "Setiap proyek diawali kesepakatan ruang lingkup, jadwal pengerjaan, dan tahapan revisi yang terukur.",
   },
   {
     title: "Responsible Use of AI Technology",
     description:
-      "Pemanfaatan teknologi AI dilakukan sebagai alat bantu produksi yang terarah dan selalu melalui tahap kurasi serta quality control manusia.",
+      "Pemanfaatan teknologi AI dilakukan sebagai alat bantu produksi yang terarah dan selalu melalui kurasi serta quality control manusia.",
   },
 ];

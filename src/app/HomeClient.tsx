@@ -17,7 +17,7 @@ export default function HomeClient() {
       <Hero />
 
       {/* Featured Services Snapshot (Max 6) */}
-      <section className="py-24 md:py-36 bg-background px-6 border-b hairline-border">
+      <section className="py-24 md:py-36 bg-background px-6 border-b border-border">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 md:mb-20">
             <div className="max-w-2xl space-y-4">
@@ -51,11 +51,11 @@ export default function HomeClient() {
                   <h3 className="text-2xl md:text-3xl font-serif mb-4 group-hover:italic transition-all">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-muted leading-relaxed line-clamp-2">
+                  <p className="text-sm text-muted leading-relaxed">
                     {service.description}
                   </p>
                 </div>
-                <div className="pt-8 mt-8 border-t hairline-border flex items-center justify-between text-[10px] uppercase tracking-widest font-bold text-accent">
+                <div className="pt-6 mt-8 border-t border-border flex items-center justify-between text-[10px] uppercase tracking-widest font-bold text-accent">
                   <span>View Details</span>
                   <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </div>
@@ -66,7 +66,7 @@ export default function HomeClient() {
       </section>
 
       {/* Featured Case Studies */}
-      <section className="py-24 md:py-36 bg-white px-6 border-b hairline-border">
+      <section className="py-24 md:py-36 bg-white px-6 border-b border-border">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 md:mb-20">
             <div className="max-w-2xl space-y-4">
